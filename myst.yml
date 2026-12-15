@@ -1,0 +1,27 @@
+version: 1
+project:
+  title: Computational Models of Music Perception
+  authors:
+    - name: Candy Xie
+      website: https://candyxie.com
+  github: https://github.com/candpixie/music-cognition
+  bibliography:
+    - references.bib
+  toc:
+    - file: intro.md
+    - title: Foundations
+      children:
+        - file: chapters/01-what-is-a-model.md
+        - file: chapters/02-sound-and-signals.md
+    - title: Perception and cognition
+      children:
+        - file: chapters/03-pitch-and-consonance.md
+        - file: chapters/04-expectation.md
+        - file: chapters/05-rhythm-beat-meter.md
+        - file: chapters/06-emotion.md
+    - title: Performance and models
+      children:
+        - file: chapters/07-expressive-performance.md
+        - file: chapters/08-brains-and-deep-models.md
+site:
+  template: book-theme
